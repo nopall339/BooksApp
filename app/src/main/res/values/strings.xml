@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">BooksApp</string>
+    <string name="cover_buku">Cover Buku</string>
+    <string name="search_hint">Cari judul, penulis, atau penerbit</string>
+    <string name="search">Cari</string>
+    <string name="book_count">%d buku</string>
+    <string name="no_books">Belum ada buku.\nKetuk \"Tambah Buku\" untuk menambahkan buku pertamamu.</string>
+    <string name="no_results">Buku tidak ditemukan.</string>
+
+    <string name="add_book">Tambah Buku</string>
+    <string name="edit_book">Edit Buku</string>
+    <string name="detail_title">Detail Buku</string>
+    <string name="back">Kembali</string>
+
+    <string name="field_title">Judul buku *</string>
+    <string name="field_author">Penulis *</string>
+    <string name="field_publisher">Penerbit</string>
+    <string name="field_year">Tahun terbit</string>
+    <string name="field_pages">Jumlah halaman</string>
+    <string name="field_desc">Deskripsi / catatan</string>
+    <string name="pick_cover">Pilih cover</string>
+    <string name="remove_cover">Hapus cover</string>
+    <string name="save">Simpan</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Hapus</string>
+    <string name="cancel">Batal</string>
+
+    <string name="error_required">Wajib diisi</string>
+    <string name="error_year">Isi 4 digit, contoh 2005</string>
+    <string name="error_pages">Angka tidak valid</string>
+    <string name="cover_failed">Gambar tidak bisa dipakai, coba gambar lain</string>
+    <string name="save_failed">Gagal menyimpan buku</string>
+    <string name="book_saved">Buku disimpan</string>
+    <string name="book_deleted">Buku dihapus</string>
+
+    <string name="delete_title">Hapus buku?</string>
+    <string name="delete_message">\"%1$s\" akan dihapus permanen.</string>
+    <string name="description">Deskripsi</string>
+    <string name="no_description">Belum ada deskripsi.</string>
+    <string name="pages_fmt">%d halaman</string>
+</resources>
